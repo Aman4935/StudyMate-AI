@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StudyMate · Study workspace</title>
+    <link rel="icon" href="/web/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/web/style.css" />
+    <script defer src="/web/app.js"></script>
+  </head>
+  <body>
+    <button id="shade" data-act="menu" aria-label="Close sidebar" hidden></button>
+    <aside id="sidebar"></aside>
+    <main>
+      <header id="topbar"></header>
+      <div id="content"><p class="loading">Opening your study space…</p></div>
+    </main>
+    <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

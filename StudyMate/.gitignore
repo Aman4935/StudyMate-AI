@@ -1,0 +1,12 @@
+# Local environments, bytecode and study data
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/
+*.sqlite3*
+.env
+tmp/
+*.zip
+.DS_Store
+Thumbs.db

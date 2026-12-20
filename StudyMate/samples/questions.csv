@@ -1,0 +1,25 @@
+page,question
+1,Which variable gives the expected output for an example?
+1,How do I predict a numerical quantity?
+1,What makes supervised learning possible?
+2,When should I use the validation set?
+2,How do I avoid leaking future information in a forecast?
+2,Which split is reserved until the very end?
+3,What are signs of an overfit model?
+3,Why are errors high on both training and validation data?
+3,How could I stop memorization by a very deep tree?
+4,Which metric counts the share of positive predictions that are right?
+4,What is the harmonic mean of precision and recall?
+4,What do we call positives that a classifier misses?
+5,Why can an update overshoot a minimum?
+5,What is one pass through all of the training data called?
+5,How does gradient decent change the parameters?
+6,How are the predictions in a regression forest combined?
+6,What is stored at a leaf?
+6,Which impurity score describes a mixture of classes?
+7,How are cluster centers recalculated in k-means?
+7,Why might spending dominate customer distance?
+7,How does standardising features help?
+8,What lets us find a passage with different wording?
+8,How do we measure vector alignment?
+8,How does retrival augmented generation use evidence?
