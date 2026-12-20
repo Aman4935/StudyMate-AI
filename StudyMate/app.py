@@ -29,7 +29,11 @@ async def lifespan(app):
 
 
 app = FastAPI(title="StudyMate", version="2.0", lifespan=lifespan)
-app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"])
+app.add_middleware(TrustedHostMiddleware,allowed_hosts=[
+    "localhost",
+    "127.0.0.1",
+    "studymate-ai-t68t.onrender.com"
+])
 
 
 @app.middleware("http")
